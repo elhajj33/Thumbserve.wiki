@@ -4,6 +4,7 @@ Thumbserve is a raspberry pi USB drive and a network share allowing you to send 
 <div> HARDWARE </div>
 This project was developed and tested using a RaspberryPi Zero 2 W. You can pick one fairly cheaply on amazon (see below).  
 
+
 **Important note**: the installer will create an 8gb drive make sure you have at least a 16gb SD card
 
 <img src="https://m.media-amazon.com/images/I/81avN1QYZEL._AC_SL1500_.jpg" height="300">
