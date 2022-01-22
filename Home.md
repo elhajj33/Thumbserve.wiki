@@ -2,5 +2,6 @@ Thumbserve is a raspberry pi USB drive and a network share allowing you to send 
 
 HARDWARE
 
-<img src="https://m.media-amazon.com/images/I/81avN1QYZEL._AC_SL1500_.jpg" height="200">
+<img src="https://m.media-amazon.com/images/I/81avN1QYZEL._AC_SL1500_.jpg" height="300">
+
 https://amzn.to/3nKTyhV
